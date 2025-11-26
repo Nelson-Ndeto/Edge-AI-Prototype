@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.pyc
+*.h5
+*.tflite
+saved_model/
+data/
